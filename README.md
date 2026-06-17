@@ -79,3 +79,5 @@
 - [gitignore.io](https://gitignore.io/) - Create useful .gitignore files for your project.
 - [keycode.info](https://keycode.info/) - JavaScript Key Code Event Tool &amp; List.
 - [TAAG](http://patorjk.com/software/taag) - Text to ASCII Art Generator.
+
+- [FreePNGConvert](https://freepngconvert.com) - Free WebP to PNG image converter that runs entirely in your browser — no uploads to a server, no signup, fast and private.
