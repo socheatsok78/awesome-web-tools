@@ -79,3 +79,4 @@
 - [gitignore.io](https://gitignore.io/) - Create useful .gitignore files for your project.
 - [keycode.info](https://keycode.info/) - JavaScript Key Code Event Tool &amp; List.
 - [TAAG](http://patorjk.com/software/taag) - Text to ASCII Art Generator.
+- [TextFaker](https://textfaker.com/) - Create realistic text message screenshots for demos, lessons, stories, and UI mockups.
