@@ -76,6 +76,8 @@
 
 ## Utilities
 
+- [Client Close Kit](https://darweesh128-cmd.github.io/client-close-kit/) - Free MIT browser freelance docs generators (invoice, quote, credit note, certificate of completion, and more). No signup.
+
 - [gitignore.io](https://gitignore.io/) - Create useful .gitignore files for your project.
 - [keycode.info](https://keycode.info/) - JavaScript Key Code Event Tool &amp; List.
 - [TAAG](http://patorjk.com/software/taag) - Text to ASCII Art Generator.
