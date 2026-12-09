@@ -78,4 +78,5 @@
 
 - [gitignore.io](https://gitignore.io/) - Create useful .gitignore files for your project.
 - [keycode.info](https://keycode.info/) - JavaScript Key Code Event Tool &amp; List.
+- [Device Tool Shed Keyboard Test](https://devicetoolshed.com/keyboard-test/) - See which key presses register on a live keyboard layout.
 - [TAAG](http://patorjk.com/software/taag) - Text to ASCII Art Generator.
