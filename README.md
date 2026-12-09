@@ -78,4 +78,5 @@
 
 - [gitignore.io](https://gitignore.io/) - Create useful .gitignore files for your project.
 - [keycode.info](https://keycode.info/) - JavaScript Key Code Event Tool &amp; List.
+- [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) - Compress photos locally in the browser and compare file sizes.
 - [TAAG](http://patorjk.com/software/taag) - Text to ASCII Art Generator.
